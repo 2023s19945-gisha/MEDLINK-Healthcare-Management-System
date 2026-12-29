@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Medlink" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/medlink_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/medlink_teal</item>
+        <item name="android:colorAccent">@color/medlink_teal</item>
+        <item name="android:navigationBarColor">@color/medlink_background</item>
+        <item name="android:windowBackground">@drawable/bg_medlink_screen</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialButtonStyle">@style/Widget.MedLink.ActionButton</item>
+        <item name="android:editTextStyle">@style/Widget.MedLink.EditText</item>
+        <item name="android:windowAnimationStyle">@style/MedLinkActivityAnimation</item>
+    </style>
+
+    <style name="Theme.Medlink" parent="Base.Theme.Medlink" />
+</resources>

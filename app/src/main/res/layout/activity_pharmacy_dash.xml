@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_medlink_screen">
+
+    <!-- =========================
+         PHARMACY DASHBOARD CONTENT
+         ========================= -->
+
+    <ScrollView
+        android:id="@+id/pharmacyDashboardContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <!-- =========================
+                 PHARMACY HERO CARD
+                 ========================= -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_medlink_header"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="18dp">
+
+                <!-- Pharmacy / Medicine Image -->
+
+                <ImageView
+                    android:id="@+id/imgPharmacyHero"
+                    android:layout_width="115dp"
+                    android:layout_height="100dp"
+                    android:contentDescription="Pharmacy"
+                    android:src="@drawable/ic_pharmacy_hero" />
+
+                <!-- Pharmacy Information -->
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="PHARMACY DASHBOARD"
+                        android:textColor="#DCEAFF"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtPharmacyName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFFFFF"
+                        android:textSize="23sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtLicenseNo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:textColor="#E8F3FF"
+                        android:textSize="13sp" />
+
+                    <!-- Hidden Pharmacy Information -->
+
+                    <TextView
+                        android:id="@+id/txtOwner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/txtAddress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/txtPharmacyPhone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/txtPharmacyEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <!-- =========================
+                 SECTION TITLE
+                 ========================= -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="Pharmacy Services"
+                android:textColor="#172B4D"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Manage medicines, prescriptions and pharmacy services"
+                android:textColor="#71809A"
+                android:textSize="14sp" />
+
+
+            <!-- =========================
+                 PHARMACY SERVICES
+                 ========================= -->
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:columnCount="2"
+                android:useDefaultMargins="true">
+
+                <!-- Prescriptions -->
+
+                <Button
+                    android:id="@+id/btnPatientPrescriptions"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/action_teal"
+                    android:drawableTop="@drawable/ic_tile_medical"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="Prescriptions"
+                    android:textAllCaps="false"
+                    android:textColor="#172B4D"
+                    android:textSize="15sp" />
+
+
+                <!-- Profile -->
+
+                <Button
+                    android:id="@+id/btnPharmacyProfile"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/action_purple"
+                    android:drawableTop="@drawable/ic_tile_profile"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="My Profile"
+                    android:textAllCaps="false"
+                    android:textColor="#172B4D"
+                    android:textSize="15sp" />
+
+
+                <!-- Medicines -->
+
+                <Button
+                    android:id="@+id/btnPharmacyMedicines"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/action_blue"
+                    android:drawableTop="@drawable/ic_tile_medical"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="Medicines"
+                    android:textAllCaps="false"
+                    android:textColor="#172B4D"
+                    android:textSize="15sp" />
+
+
+                <!-- Orders -->
+
+                <Button
+                    android:id="@+id/btnPharmacyOrders"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/action_orange"
+                    android:drawableTop="@drawable/ic_tile_medical"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="Orders"
+                    android:textAllCaps="false"
+                    android:textColor="#172B4D"
+                    android:textSize="15sp" />
+
+
+                <!-- Pharmacy Bills -->
+
+                <Button
+                    android:id="@+id/btnPharmacyBills"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/action_blue"
+                    android:drawableTop="@drawable/ic_tile_medical"
+                    android:gravity="center"
+                    android:padding="12dp"
+                    android:text="Pharmacy Bills"
+                    android:textAllCaps="false"
+                    android:textColor="#172B4D"
+                    android:textSize="15sp" />
+
+            </GridLayout>
+
+
+            <!-- =========================
+                 LOGOUT
+                 ========================= -->
+
+            <Button
+                android:id="@+id/btnLogoutPharmacy"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="15dp"
+                android:backgroundTint="#E95A5A"
+                android:text="Logout"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+    <!-- =========================
+         LOADING
+         ========================= -->
+
+    <LinearLayout
+        android:id="@+id/pharmacyLoadingContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Loading pharmacy dashboard..."
+            android:textColor="#71809A"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+
+    <!-- =========================
+         ERROR
+         ========================= -->
+
+    <LinearLayout
+        android:id="@+id/pharmacyErrorContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="25dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/txtPharmacyError"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="#D64545"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnRetryPharmacy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Retry"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</FrameLayout>
+
