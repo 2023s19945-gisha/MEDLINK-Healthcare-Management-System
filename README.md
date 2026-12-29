@@ -1,4 +1,6 @@
 # MEDLINK – Connected Healthcare Management System
+<img width="720" height="1520" alt="doctor-patient-registration" src="https://github.com/user-attachments/assets/870d303a-effd-4530-956a-0a2225c0a87e" />
+<img width="792" height="447" alt="image" src="https://github.com/user-attachments/assets/e05dce34-1d89-4ecb-ad1b-a6b639ded6ed" />
 
 ![Platform: Android](https://img.shields.io/badge/Platform-Android-3DDC84)
 ![Language: Java](https://img.shields.io/badge/Language-Java-E76F00)
@@ -8,6 +10,7 @@
 ## Overview
 
 MEDLINK is a university mobile application project that connects patients, doctors and pharmacies in a unified Android healthcare management platform. It aims to reduce fragmented communication and simplify appointment management, medical records, digital prescriptions and pharmacy interactions.
+<img width="872" height="701" alt="image" src="https://github.com/user-attachments/assets/1ee41082-a0f4-4999-aabe-5c153e307dc1" />
 
 ## Features
 
@@ -45,6 +48,11 @@ flowchart TD
 See [architecture and data model](docs/ARCHITECTURE.md) for more details.
 
 ## Application screenshot
+<img width="720" height="1520" alt="7" src="https://github.com/user-attachments/assets/e703df02-2cb0-4b6e-ac48-ce436d217b6a" />
+<img width="720" height="1520" alt="5" src="https://github.com/user-attachments/assets/9acf19d9-e0da-4cfd-ad7c-5dc09999cccd" />
+<img width="720" height="1520" alt="6" src="https://github.com/user-attachments/assets/07df104e-c5af-4a6f-b28e-3cde6b3ba629" />
+<img width="720" height="1520" alt="24" src="https://github.com/user-attachments/assets/8e681906-6e3e-441b-ad04-b31c342d0283" />
+<img width="720" height="1520" alt="doctor-patient-registration" src="https://github.com/user-attachments/assets/40520882-1e8d-4109-91ff-a5c39502a9e9" />
 
 <img src="screenshots/doctor-patient-registration.jpeg" alt="MEDLINK patient registration screen in the doctor module" width="260">
 
