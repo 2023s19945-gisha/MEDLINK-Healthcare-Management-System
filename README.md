@@ -49,7 +49,7 @@ See [architecture and data model](docs/ARCHITECTURE.md) for more details.
 
 ## Application screenshot
 
-<img width="200" height="400" alt="5" src="https://github.com/user-attachments/assets/9acf19d9-e0da-4cfd-ad7c-5dc09999cccd" />
+<img width="200" height="400" alt="7" src="https://github.com/user-attachments/assets/183faa50-85e5-4e86-8b52-b24f002b73c9" />
 <img width="200" height="400" alt="6" src="https://github.com/user-attachments/assets/07df104e-c5af-4a6f-b28e-3cde6b3ba629" />
 <img width="200" height="400" alt="24" src="https://github.com/user-attachments/assets/8e681906-6e3e-441b-ad04-b31c342d0283" />
 <img width="200" height="400" alt="doctor-patient-registration" src="https://github.com/user-attachments/assets/40520882-1e8d-4109-91ff-a5c39502a9e9" />
