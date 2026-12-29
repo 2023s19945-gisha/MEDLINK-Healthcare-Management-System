@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Medlink"
+        tools:targetApi="31">
+        <activity android:name=".PatientProfileActivity" android:exported="false" />
+        <activity android:name=".PharmacyProfileActivity" android:exported="false" />
+        <activity android:name=".DoctorBillsActivity" android:exported="false" />
+        <activity android:name=".PharmacyBillActivity" android:exported="false" />
+        <activity android:name=".PharmacyRequestsActivity" android:exported="false" />
+        <activity android:name=".PharmacySelectionActivity" android:exported="false" />
+        <activity android:name=".DataFeatureActivity" android:exported="false" />
+        <activity android:name=".DoctorPatientProfileActivity" android:exported="false" />
+        <activity android:name=".DoctorOwnProfileActivity" android:exported="false" />
+        <activity android:name=".DoctorPrescriptionsActivity" android:exported="false" />
+        <activity android:name=".DoctorPrescriptionDetailActivity" android:exported="false" />
+        <activity android:name=".PatientPrescriptionDetailActivity" android:exported="false" />
+        <activity
+            android:name=".BookAppointmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PatientAppointmentsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorAppointmentsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PharmacyDash"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorDash"
+            android:exported="false" />
+        <activity
+            android:name=".PatientDash"
+            android:exported="false" />
+        <activity
+            android:name=".pharmacy_register"
+            android:exported="false" />
+        <activity
+            android:name=".doctor_register"
+            android:exported="false" />
+        <activity
+            android:name=".patient_register"
+            android:exported="false" />
+        <activity
+            android:name=".register_selection"
+            android:exported="false" />
+        <activity
+            android:name=".login"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

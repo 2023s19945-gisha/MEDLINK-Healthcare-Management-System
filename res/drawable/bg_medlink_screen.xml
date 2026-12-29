@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap
+            android:alpha="38"
+            android:gravity="fill"
+            android:src="@drawable/chatgpt_image_jun_29__2026__04_03_21_pm" />
+    </item>
+
+</layer-list>

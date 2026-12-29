@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Image -->
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/chatgpt_image_jun_29__2026__04_03_21_pm" />
+
+    <!-- Dark Overlay -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" />
+
+    <!-- Content -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="medlink"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="32sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Register As"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:layout_marginBottom="35dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="👨‍⚕️  Doctor"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:layout_marginBottom="15dp"
+            app:cornerRadius="30dp"
+            android:backgroundTint="#0F9D58"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPatient"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🧑  Patient"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:layout_marginBottom="15dp"
+            app:cornerRadius="30dp"
+            android:backgroundTint="#2196F3"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPharmacy"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="💊  Pharmacy"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            app:cornerRadius="30dp"
+            android:backgroundTint="#FF9800"/>
+
+    </LinearLayout>
+
+</FrameLayout>

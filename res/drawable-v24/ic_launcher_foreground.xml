@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Smaller medical cross with black outline -->
+
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="
+            M45,20
+            C43.3,20 42,21.3 42,23
+            L42,36
+            L29,36
+            C27.3,36 26,37.3 26,39
+            L26,49
+            C26,50.7 27.3,52 29,52
+            L42,52
+            L42,82
+            C42,83.7 43.3,85 45,85
+            L63,85
+            C64.7,85 66,83.7 66,82
+            L66,52
+            L79,52
+            C80.7,52 82,50.7 82,49
+            L82,39
+            C82,37.3 80.7,36 79,36
+            L66,36
+            L66,23
+            C66,21.3 64.7,20 63,20
+            Z" />
+
+    <!-- Smaller person head -->
+
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="
+            M54,30
+            A5,5 0,1 0,54,40
+            A5,5 0,1 0,54,30
+            Z" />
+
+    <!-- Smaller person body / arms -->
+
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="
+            M42,53
+            C42,48 46,44 51,44
+            L57,44
+            C62,44 66,48 66,53
+            L66,58
+            L60,58
+            L60,51
+            L58,51
+            L58,65
+            L51,65
+            L51,51
+            L49,51
+            L49,58
+            L42,58
+            Z" />
+
+    <!-- Dark heartbeat line -->
+
+    <path
+        android:fillColor="#00BCD4"
+        android:pathData="
+            M17,69
+            L31,69
+            L35,65
+            L40,74
+            L46,59
+            L52,78
+            L58,67
+            L63,72
+            L72,72
+            L77,67
+            L83,69
+            L92,69
+            L92,73
+            L84,73
+            L78,77
+            L71,77
+            L64,74
+            L58,74
+            L52,84
+            L46,66
+            L41,81
+            L35,72
+            L32,74
+            L17,74
+            Z" />
+
+</vector>
