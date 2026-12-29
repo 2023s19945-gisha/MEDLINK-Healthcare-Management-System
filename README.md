@@ -1,88 +1,104 @@
 # MEDLINK – Connected Healthcare Management System
 
-![Android](https://img.shields.io/badge/Platform-Android-green)
-![Java](https://img.shields.io/badge/Language-Java-orange)
-![Firebase](https://img.shields.io/badge/Backend-Firebase-yellow)
-![Status](https://img.shields.io/badge/Status-Academic_Prototype-blue)
+![Platform: Android](https://img.shields.io/badge/Platform-Android-3DDC84)
+![Language: Java](https://img.shields.io/badge/Language-Java-E76F00)
+![Backend: Firebase](https://img.shields.io/badge/Backend-Firebase-FFCA28)
+![Status: Academic prototype](https://img.shields.io/badge/Status-Academic%20prototype-2563EB)
 
-## Project Overview
+## Overview
 
-MEDLINK is an Android-based healthcare management application developed as a university academic project. It connects patients, doctors and pharmacies through a unified digital platform, simplifying healthcare coordination and information management.
-<img width="872" height="701" alt="image" src="https://github.com/user-attachments/assets/fe103af1-3d4c-43dc-91d4-defc728844cc" />
+MEDLINK is a university mobile application project that connects patients, doctors and pharmacies in a unified Android healthcare management platform. It aims to reduce fragmented communication and simplify appointment management, medical records, digital prescriptions and pharmacy interactions.
 
-## Objectives
+## Features
 
-- Digitize healthcare management processes.
-- Improve doctor–patient coordination.
-- Simplify appointment and prescription management.
-- Connect pharmacies with patients and doctors.
-- Provide centralized cloud-based information management.
+| Patient | Doctor | Pharmacy |
+| --- | --- | --- |
+| Register and manage profiles | Register and manage patients | Manage pharmacy profile |
+| Find doctors and book appointments | Review and manage appointments | Receive prescriptions from patients or doctors |
+| View and upload medical reports | Review patient history and reports | Review prescription requests |
+| View and share prescriptions | Create and share prescriptions | Create and upload pharmacy bills |
 
-## Key Features
+## Technology stack
 
-### Patient Module
-- User registration and authentication
-- Patient profile management
-- Doctor selection and appointment booking
-- Medical history and report viewing
-- Digital prescription management
-- Prescription sharing with pharmacies
+- **Frontend:** Java, XML layouts, Android SDK, AndroidX, Material Components
+- **Development:** Android Studio and Gradle
+- **Authentication:** Firebase Authentication
+- **Database:** Cloud Firestore
+- **File uploads:** Cloudinary via HTTP
 
-### Doctor Module
-- Doctor profile management
-- Patient registration and management
-- Appointment approval and management
-- Patient medical history management
-- Digital prescription creation
-- Prescription sharing with pharmacies
+## Application architecture
 
-### Pharmacy Module
-- Pharmacy registration and authentication
-- Doctor-sent and patient-sent prescription management
-- Prescription request processing
-- Pharmacy bill image uploads
+```mermaid
+flowchart TD
+    A[MEDLINK Android application] --> B[Firebase Authentication]
+    B --> P[Patient dashboard]
+    B --> D[Doctor dashboard]
+    B --> H[Pharmacy dashboard]
+    P --> F[Cloud Firestore]
+    D --> F
+    H --> F
+    P --> C[Cloudinary uploads]
+    D --> C
+    H --> C
+```
 
-## Technologies Used
+See [architecture and data model](docs/ARCHITECTURE.md) for more details.
 
-| Technology | Purpose |
-|---|---|
-| Java | Application development |
-| XML | User interface design |
-| Android Studio | Development environment |
-| Firebase Authentication | User authentication |
-| Cloud Firestore | Cloud database management |
-| Cloudinary | File and image uploads |
-| Gradle | Build management |
+## Application screenshot
 
-## System Architecture
+<img src="screenshots/doctor-patient-registration.jpeg" alt="MEDLINK patient registration screen in the doctor module" width="260">
 
-The application uses a role-based architecture with separate dashboards for patients, doctors and pharmacies. Firebase Authentication manages user authentication, Cloud Firestore handles application data, and Cloudinary supports document and image uploads.
+Additional screenshots should use fictional demo accounts and contain no personal or medical information.
 
-## Future Improvements
+## Repository structure
 
-- Push notifications
-- Doctor availability and time-slot management
+```text
+MEDLINK-Healthcare-Management-System/
+├── app/
+│   └── src/
+│       └── main/
+│           ├── java/com/example/medlink/
+│           ├── res/
+│           └── AndroidManifest.xml
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── SETUP.md
+│   └── PUBLICATION_CHECKLIST.md
+├── screenshots/
+│   └── doctor-patient-registration.jpeg
+├── .gitignore
+└── README.md
+```
+
+## Setup and installation
+
+This repository is an organized source export, not a complete buildable Android Studio project yet. The original Gradle configuration, Gradle wrapper, Firebase configuration and Firestore security rules were not supplied.
+
+Restore the missing files from your original Android Studio project, then configure an isolated Firebase demonstration project and Cloudinary test account. See the [setup guide](docs/SETUP.md).
+
+## Skills demonstrated
+
+- Android development and object-oriented programming in Java
+- XML layouts and mobile UI/UX design
+- Role-based application workflows
+- Firebase Authentication and Firestore integration
+- HTTP file upload integration
+- Application architecture and data modeling
+
+## Roadmap
+
+- Appointment and prescription notifications
+- Doctor availability and time-slot scheduling
 - Doctor–patient messaging
-- Improved document storage and access control
-- Healthcare workflow analytics
-- Enhanced data privacy and security
+- Secure document access and storage
+- Improved access-control testing and validation
 
-## Skills Demonstrated
+## Project status
 
-- Android application development
-- Object-oriented programming
-- Mobile UI/UX design
-- Cloud database integration
-- User authentication
-- Role-based application design
-- API integration
-- Software system design
-- Problem-solving
+Academic prototype. The supplied source implements core workflows; the organized export has not been compiled or tested end to end.
 
-## Project Status
+**Disclaimer:** This project is for educational purposes only. Do not use it for clinical care or real patient data. Authentication, authorization, secure file storage and data protection must be independently verified before any real-world use.
 
-Academic prototype with core healthcare management workflows implemented. Further development, security validation and testing are required before production deployment.
+## License
 
-## Disclaimer
-
-This application was developed for academic and educational purposes. It is not intended for clinical use or the management of real patient data.
+No open-source license has been assigned to this source export. Confirm project ownership and collaborator permissions before selecting a license.
